@@ -1,7 +1,7 @@
-Markdown<div align="center">
+<div align="center">
 
 # **I AM EMERALD**
-### *Cybersecurity · System Administration · Information Technology 🔐*
+### *Cybersecurity | System Administration | IT Support 🔐*
 
 [![Email](https://img.shields.io/badge/Email-venuyeed%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:venuyeed@gmail.com)
 [![Phone](https://img.shields.io/badge/Accra%2C_Ghana-%2B233%20500960793-0ea5e9?style=flat-square&logo=whatsapp&logoColor=white)](tel:+233500960793)
@@ -49,6 +49,173 @@ flowchart TD
     style B fill:#0d1117,stroke:#22c55e,stroke-width:2px,color:#fff
     style C fill:#0d1117,stroke:#f97316,stroke-width:2px,color:#fff
     style D fill:#0d1117,stroke:#a855f7,stroke-width:2px,color:#fff
-🎓 Academic Curriculum HighlightsSemesterSubjectCreditsSemester 1Communication Skills I3Semester 1Foreign Language (French)3Semester 1Fundamentals of Information Technology3Semester 1Basics of Accounting3Semester 1African Studies3Semester 1Pre-Calculus2Semester 2Communication Skills II3Semester 2Logic and Critical Thinking3Semester 2Fundamentals of Programming3Semester 2Basic Digital Electronics3Semester 2Microeconomics3Semester 2Calculus2SemesterSubjectCreditsSemester 1Computer Organization & Architecture3Semester 1Object-Oriented Programming (C++)3Semester 1Statistics & Probability3Semester 1Operating System Concepts3Semester 1Principles of Management3Semester 1Linear Algebra3Semester 2Data Communication3Semester 2Java Programming3Semester 2Data Structures & Algorithms3Semester 2Systems Analysis & Design3Semester 2Web and Internet-Based Technologies3Semester 2Database Concepts & Design3SemesterSubjectCreditsSemester 1Computer Networks3Semester 1Software Engineering3Semester 1Computer Graphics3Semester 1Web-Based Application Development3Semester 1Management Information Systems3Semester 1Human Behavior in Organizations3Semester 2Network & System Administration3Semester 2Human-Computer Interaction3Semester 2Data Warehousing & Data Mining3Semester 2Mobile Application Development3Semester 2Research Methods3Semester 2Wireless Communication3SemesterSubjectTypeCreditsSemester 1Business Intelligence & Data AnalyticsCore3Semester 1Computer & Communication SecurityCore3Semester 1IT EntrepreneurshipCore3Semester 1Business AnalysisElective3Semester 1Game Application DevelopmentElective3Semester 1Database Management SystemsElective3Semester 1Project Identification, Analysis & DesignCore3Semester 2Emerging Trends in IT BusinessCore3Semester 2IT Project ManagementCore3Semester 2Ethical & Legal Issues in ComputingCore2Semester 2Embedded SystemsElective3Semester 2IT Service ManagementElective3Semester 2E-Business & E-CommerceCore3Semester 2Project Development, Implementation & ExecutionCore3🏆 Certifications🟢 ISC² Certified in Cybersecurity (CC) — Physical security, network defense, access controls🟡 Google Cybersecurity Certificate — Linux shell scripting, SQL, Python fundamentals, SIEM investigation🟡 Google IT Support Professional Certificate — IT hardware, operating systems, system administration, network troubleshooting🛠️ Skills & ToolsSystems & Administration
+```
 
-Active Directory · OS installation & patching · Endpoint anti-virus · System backups · Hardware & network troubleshootingSecurity & TestingNetwork Defense · Access Controls · SIEM Investigation · Regression, Functional & UAT Testing · Incident & defect reportingLanguages & Web📌 Experience & Leadership Highlights🛡️ Information Technology Intern — Ghana Armed Forces HQ, IT Directorate (Jul 2025 – Aug 2025)Diagnosed hardware, network connectivity, and security-configuration issues across administrative departments, resolving most cases without escalation.Configured Active Directory group credentials, restricted endpoint access, and ran periodic system backups in a high-security environment.Installed and patched authorized operating systems, application suites, and endpoint anti-virus software in line with defense IT security standards.🧪 Technical Support & Application Tester — I-Akrotech Company Limited (Apr 2026 – Jun 2026)Delivered Tier-1 application support for software configuration and navigation issues.Logged, categorized, and tracked system bugs and support tickets in incident tracking databases.Executed regression, functional, and User Acceptance Testing (UAT) test cases and documented reproducible defect reports for developers.🤝 Leadership & Community RolesConference Relations Officer (Oct 2026)Business Outreach, Coordination & Logistics Lead — Cerveau Initiative (Aug 2025 – Present)
+---
+
+## 🎓 Academic Curriculum Highlights
+
+<details>
+<summary><b>Level 100 — Foundation</b></summary>
+<br/>
+
+| Semester | Subject | Credits |
+|---|---|---|
+| Semester I | Communication Skills I | 3 |
+| Semester I | Foreign Language (French) | 3 |
+| Semester I | Fundamentals of Information Technology | 3 |
+| Semester I | Basics of Accounting | 3 |
+| Semester I | African Studies | 3 |
+| Semester I | Pre-Calculus | 2 |
+| Semester II | Communication Skills II | 3 |
+| Semester II | Logic and Critical Thinking | 3 |
+| Semester II | Fundamentals of Programming | 3 |
+| Semester II | Basic Digital Electronics | 3 |
+| Semester II | Microeconomics | 3 |
+| Semester II | Calculus | 2 |
+
+</details>
+
+<details>
+<summary><b>Level 200 — Computing & Systems</b></summary>
+<br/>
+
+| Semester | Subject | Credits |
+|---|---|---|
+| Semester I | Computer Organization & Architecture | 3 |
+| Semester I | Object-Oriented Programming (C++) | 3 |
+| Semester I | Statistics & Probability | 3 |
+| Semester I | Operating System Concepts | 3 |
+| Semester I | Principles of Management | 3 |
+| Semester I | Linear Algebra | 3 |
+| Semester II | Data Communication | 3 |
+| Semester II | Java Programming | 3 |
+| Semester II | Data Structures & Algorithms | 3 |
+| Semester II | Systems Analysis & Design | 3 |
+| Semester II | Web and Internet-Based Technologies | 3 |
+| Semester II | Database Concepts & Design | 3 |
+
+</details>
+
+<details>
+<summary><b>Level 300 — Networks, Software & Administration</b></summary>
+<br/>
+
+| Semester | Subject | Credits |
+|---|---|---|
+| Semester I | Computer Networks | 3 |
+| Semester I | Software Engineering | 3 |
+| Semester I | Computer Graphics | 3 |
+| Semester I | Web-Based Application Development | 3 |
+| Semester I | Management Information Systems | 3 |
+| Semester I | Human Behavior in Organizations | 3 |
+| Semester II | Network & System Administration | 3 |
+| Semester II | Human-Computer Interaction | 3 |
+| Semester II | Data Warehousing & Data Mining | 3 |
+| Semester II | Mobile Application Development | 3 |
+| Semester II | Research Methods | 3 |
+| Semester II | Wireless Communication | 3 |
+
+</details>
+
+<details>
+<summary><b>Level 400 — Specialization & Project</b></summary>
+<br/>
+
+| Semester | Subject | Type | Credits |
+|---|---|---|---|
+| Semester I | Business Intelligence & Data Analytics | Core | 3 |
+| Semester I | Computer & Communication Security | Core | 3 |
+| Semester I | IT Entrepreneurship | Core | 3 |
+| Semester I | Business Analysis | Elective | 3 |
+| Semester I | Game Application Development | Elective | 3 |
+| Semester I | Database Management Systems | Elective | 3 |
+| Semester I | Project Identification, Analysis & Design | Core | 3 |
+| Semester II | Emerging Trends in IT Business | Core | 3 |
+| Semester II | IT Project Management | Core | 3 |
+| Semester II | Ethical & Legal Issues in Computing | Core | 3 |
+| Semester II | Embedded Systems | Elective | 3 |
+| Semester II | IT Service Management | Elective | 3 |
+| Semester II | E-Business & E-Commerce | Core | 3 |
+| Semester II | Project Development, Implementation & Execution | Core | 3 |
+
+**Elective specializations:**
+- **Level 400, Sem I:** Business Analysis · Game Application Development · Database Management Systems
+- **Level 400, Sem II:** Embedded Systems · IT Service Management
+
+</details>
+
+---
+
+## 🏆 Certifications
+
+- 🟢 **ISC² Certified in Cybersecurity (CC)** — Physical security, network defense, access controls
+- 🟡 **Google Cybersecurity Certificate** — Linux shell scripting, SQL, Python fundamentals, SIEM investigation
+- 🟡 **Google IT Support Professional Certificate** — IT hardware, operating systems, system administration, network troubleshooting
+
+---
+
+## 🛠️ Skills & Tools
+
+**Systems & Administration**
+`Active Directory` · OS installation & patching · Endpoint anti-virus · System backups · Hardware & network troubleshooting
+
+**Security**
+Network defense · Access controls · SIEM investigation
+
+**Testing & Support**
+Regression, functional & UAT testing · Incident & defect reporting
+
+**Languages**
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux%2FBash-FCC624?style=flat-square&logo=linux&logoColor=black)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+
+---
+
+## 📌 Experience & Leadership Highlights
+
+### 🛡️ Information Technology Intern — Ghana Armed Forces HQ, IT Directorate
+*Jul 2025 – Aug 2025*
+- Diagnosed hardware, network connectivity, and security-configuration issues across administrative departments, resolving most cases without escalation
+- Configured Active Directory group credentials, restricted endpoint access, and ran periodic system backups in a high-security environment
+- Installed and patched authorized operating systems, application suites, and endpoint anti-virus software in line with defense IT security standards
+
+### 🧪 Technical Support & Application Tester — I-Akrotech Company Limited
+*Apr 2026 – Jun 2026*
+- Delivered Tier-1 application support for software configuration and navigation issues
+- Logged, categorized, and tracked system bugs and support tickets in incident tracking databases
+- Executed regression, functional, and User Acceptance Testing (UAT) test cases and documented reproducible defect reports for developers
+
+### 🤝 Leadership & Community Roles
+- **Conference Relations Officer** — Oct 2026
+- **Business Outreach, Coordination & Logistics Lead**, Cerveau Initiative — Aug 2025 – Present
+
+---
+
+## 🤝 Let's Connect
+
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:venuyeed@gmail.com)
+
+<!-- Add when Emerald has the links: replace YOUR_HANDLE / YOUR_USERNAME, then move these lines outside this comment.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_HANDLE/)
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true)
+
+</div>
+-->
+
+---
+
+<div align="center">
+<sub>💬 "Every ticket, every patch, every test case — one step closer to securing the systems people rely on." 🛡️</sub>
+</div>
